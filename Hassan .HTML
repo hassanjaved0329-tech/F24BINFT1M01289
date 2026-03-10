@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Form</title>
+</head>
+<style>
+    * {
+        padding: 0%;
+        margin: 0%;
+    }
+
+    form {
+        border: 1px solid black;
+        border-radius: 10px;
+        height: auto;
+        width: 40%;
+        margin: 70px 0px 0px 360px;
+        padding: 40px 40px 20px 40px;
+    }
+
+    #submit {
+        color: white;
+        background-color: orange;
+        padding: 15px;
+        border: 1px;
+        border-radius: 10px;
+        font-size: larger;
+    }
+
+    input {
+        margin: 20px 0px 20px 0px;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid;
+        width: 95%;
+    }
+
+    label {
+        font-size: larger;
+        margin: 20px 0px 20px 0px;
+        font-weight: bold;
+    }
+
+    textarea {
+        margin: 20px 0px 0px 0px;
+        padding: 10px;
+        border-radius: 6px;
+        border: 1px solid;
+        font-size: larger;
+        width: 95%;
+    }
+
+    #submit {
+        width: 20%;
+    }
+</style>
+
+<body>
+ 
+    <form>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" placeholder="Enter Name"><br>
+
+        <label for="email">Email</label><br>
+        <input type="email" id="email" placeholder="Enter Email"><br>
+
+        <label for="message">Message</label><br>
+        <textarea id="message" rows="4" cols="40" placeholder="Type Your Message"></textarea><br>
+
+        <input id="submit" type="submit">
+    </form>
+
+</body>
+
+</html>
